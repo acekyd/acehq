@@ -500,24 +500,4 @@ useSeoMeta({
 })
 
 // Structured data for services
-useSchemaOrg([
-  {
-    '@type': 'Service',
-    name: 'AI Workflow Consulting',
-    description: 'Strategic AI agent implementation, MCP server optimization, and automation workflows for engineering teams',
-    provider: {
-      '@type': 'Organization',
-      name: 'AceHQ'
-    }
-  },
-  {
-    '@type': 'Service', 
-    name: 'Developer Relations Strategy',
-    description: 'DevRel strategy development, community building frameworks, and developer advocacy programs',
-    provider: {
-      '@type': 'Organization',
-      name: 'AceHQ'
-    }
-  }
-])
 </script>

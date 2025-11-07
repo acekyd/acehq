@@ -366,39 +366,4 @@ useSeoMeta({
 })
 
 // Structured data for person
-useSchemaOrg([
-  {
-    '@type': 'Person',
-    name: 'Adewale Abati',
-    jobTitle: 'Staff Developer Advocate',
-    worksFor: {
-      '@type': 'Organization',
-      name: 'Block'
-    },
-    address: {
-      '@type': 'PostalAddress',
-      addressLocality: 'Amsterdam',
-      addressCountry: 'Netherlands'
-    },
-    nationality: 'Nigerian',
-    description: 'Staff Developer Advocate specializing in AI workflows, developer relations, and community building. Conference speaker and multi-platform content creator.',
-    url: 'https://acehq.xyz/about',
-    sameAs: [
-      'https://twitter.com/acekyd',
-      'https://linkedin.com/in/adewaleabati',
-      'https://github.com/acekyd',
-      'https://youtube.com/@aceKYDtv',
-      'https://adewaleabati.com',
-      'https://acekyd.com'
-    ],
-    knowsAbout: [
-      'AI Workflows',
-      'Developer Relations',
-      'Community Building',
-      'MCP Servers',
-      'Conference Speaking',
-      'Content Creation'
-    ]
-  }
-])
 </script>

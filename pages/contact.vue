@@ -296,28 +296,4 @@ useSeoMeta({
 })
 
 // Structured data for contact
-useSchemaOrg([
-  {
-    '@type': 'ContactPage',
-    name: 'Contact AceHQ',
-    description: 'Contact information and consultation booking for AceHQ professional services',
-    url: 'https://acehq.xyz/contact',
-    mainEntity: {
-      '@type': 'Organization',
-      name: 'AceHQ',
-      contactPoint: {
-        '@type': 'ContactPoint',
-        telephone: '',
-        email: 'hello@acehq.xyz',
-        contactType: 'Customer Service',
-        availableLanguage: 'English'
-      },
-      address: {
-        '@type': 'PostalAddress',
-        addressLocality: 'Amsterdam',
-        addressCountry: 'Netherlands'
-      }
-    }
-  }
-])
 </script>
