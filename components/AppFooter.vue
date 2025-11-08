@@ -30,7 +30,7 @@
               class="text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors p-2 rounded-lg hover:bg-gray-100 dark:hover:bg-gray-800"
               :aria-label="social.name"
             >
-              <UIcon :name="social.icon" class="w-5 h-5" />
+              <Icon :name="social.icon" class="w-5 h-5" />
             </a>
           </div>
         </div>
@@ -94,7 +94,7 @@
               class="px-4 py-2 bg-blue-600 hover:bg-blue-700 disabled:bg-blue-400 text-white rounded-lg transition-colors focus-ring"
             >
               <span v-if="!isSubscribing">Subscribe</span>
-              <UIcon v-else name="i-heroicons-arrow-path-20-solid" class="w-4 h-4 animate-spin" />
+              <Icon v-else name="i-heroicons-arrow-path-20-solid" class="w-4 h-4 animate-spin" />
             </button>
           </form>
         </div>
@@ -118,7 +118,7 @@
           
           <div class="flex items-center space-x-4 mt-4 sm:mt-0">
             <span class="flex items-center text-sm text-gray-500 dark:text-gray-400">
-              <UIcon name="i-heroicons-heart-20-solid" class="w-4 h-4 text-red-500 mr-1" />
+              <Icon name="i-heroicons-heart-20-solid" class="w-4 h-4 text-red-500 mr-1" />
               Built with Nuxt.js
             </span>
           </div>

@@ -4,7 +4,7 @@
     <div class="flex items-start justify-between mb-4">
       <div class="flex items-center">
         <div :class="iconBgClass" class="inline-flex p-3 rounded-xl group-hover:scale-105 transition-transform">
-          <UIcon :name="icon" :class="iconColorClass" class="w-6 h-6" />
+          <Icon :name="icon" :class="iconColorClass" class="w-6 h-6" />
         </div>
         <div class="ml-3">
           <div class="text-sm text-gray-500 dark:text-gray-400">{{ category }}</div>
@@ -16,7 +16,7 @@
       
       <!-- External Link Icon -->
       <div v-if="link && !isInternal" class="opacity-0 group-hover:opacity-100 transition-opacity">
-        <UIcon name="i-heroicons-arrow-top-right-on-square-20-solid" class="w-5 h-5 text-gray-400" />
+        <Icon name="i-heroicons-arrow-top-right-on-square-20-solid" class="w-5 h-5 text-gray-400" />
       </div>
     </div>
     
@@ -55,7 +55,7 @@
         :class="linkClass"
       >
         <span>{{ linkText }}</span>
-        <UIcon 
+        <Icon 
           :name="linkIcon" 
           class="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" 
         />

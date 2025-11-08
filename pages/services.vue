@@ -18,7 +18,7 @@
             to="/contact"
             class="inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white text-lg font-semibold rounded-xl transition-colors focus-ring btn-primary-hover"
           >
-            <UIcon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 mr-2" />
+            <Icon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 mr-2" />
             Schedule Discovery Call
           </NuxtLink>
           
@@ -27,7 +27,7 @@
             class="inline-flex items-center px-8 py-4 bg-white dark:bg-gray-800 border-2 border-blue-600 text-blue-600 dark:text-blue-400 text-lg font-semibold rounded-xl hover:bg-blue-50 dark:hover:bg-gray-700 transition-colors focus-ring"
           >
             Explore Services
-            <UIcon name="i-heroicons-arrow-down-20-solid" class="w-5 h-5 ml-2" />
+            <Icon name="i-heroicons-arrow-down-20-solid" class="w-5 h-5 ml-2" />
           </a>
         </div>
       </div>
@@ -75,23 +75,23 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">What We Offer</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         AI agent strategy and implementation planning
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         MCP server setup and optimization
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Developer velocity improvements through automation
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Custom workflow development (Cursor, Goose integration)
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Team training and onboarding programs
                       </li>
                     </ul>
@@ -101,19 +101,19 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">Ideal For</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-building-office-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-building-office-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
                         Engineering teams adopting AI agents
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-chart-bar-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-chart-bar-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
                         Companies scaling developer productivity
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-cog-6-tooth-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-cog-6-tooth-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
                         Organizations implementing MCP protocols
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-wrench-screwdriver-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-wrench-screwdriver-20-solid" class="w-5 h-5 text-blue-500 mt-0.5 mr-3 flex-shrink-0" />
                         Developer tools companies
                       </li>
                     </ul>
@@ -178,23 +178,23 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">Core Services</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         DevRel strategy development and roadmaps
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Community building frameworks and playbooks
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Developer advocacy program design
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Content strategy for technical audiences
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Conference speaking and workshop development
                       </li>
                     </ul>
@@ -204,19 +204,19 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">Deliverables</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-document-text-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-document-text-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
                         Comprehensive DevRel roadmaps
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-users-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-users-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
                         Community engagement playbooks
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
                         Content calendars and strategy guides
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-chart-bar-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-chart-bar-20-solid" class="w-5 h-5 text-purple-500 mt-0.5 mr-3 flex-shrink-0" />
                         Metrics and KPIs frameworks
                       </li>
                     </ul>
@@ -245,23 +245,23 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">Community Services</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Discord server setup and management
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Community engagement strategies
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Event planning and execution (virtual/in-person)
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Moderation and safety protocols
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Creator collaboration frameworks
                       </li>
                     </ul>
@@ -271,19 +271,19 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">Experience</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-simple-icons-discord" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-simple-icons-discord" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Running AceHQ Discord community
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-puzzle-piece-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-puzzle-piece-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Gaming communities (BTG, myproclubs.com)
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-microphone-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-microphone-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Conference networking and events
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-video-camera-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-video-camera-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Streaming community engagement
                       </li>
                     </ul>
@@ -312,23 +312,23 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">Content Formats</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Live streaming (Twitch, YouTube)
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Video production and editing
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Technical tutorials and documentation
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Conference talks and presentations
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-0.5 mr-3 flex-shrink-0" />
                         Blog posts and newsletters
                       </li>
                     </ul>
@@ -338,19 +338,19 @@
                     <h4 class="font-semibold text-gray-900 dark:text-white">Equipment & Setup</h4>
                     <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400">
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-camera-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-camera-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
                         Professional DSLR cameras
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-computer-desktop-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-computer-desktop-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
                         Streamlabs OBS setup
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-device-tablet-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-device-tablet-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
                         TouchPortal stream control
                       </li>
                       <li class="flex items-start">
-                        <UIcon name="i-heroicons-cog-6-tooth-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
+                        <Icon name="i-heroicons-cog-6-tooth-20-solid" class="w-5 h-5 text-orange-500 mt-0.5 mr-3 flex-shrink-0" />
                         Automation tools (Streamer.bot)
                       </li>
                     </ul>
@@ -378,7 +378,7 @@
           <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-md border border-gray-200 dark:border-gray-700">
             <div class="text-center mb-6">
               <div class="inline-flex p-3 bg-blue-100 dark:bg-blue-900/30 rounded-xl mb-4">
-                <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
+                <Icon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
               </div>
               <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Discovery Call</h3>
               <p class="text-gray-600 dark:text-gray-400">Free 30-minute consultation to discuss your needs</p>
@@ -386,19 +386,19 @@
             
             <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400 mb-6">
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Understand your current challenges
               </li>
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Explore potential solutions
               </li>
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Discuss project scope and timeline
               </li>
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Get initial recommendations
               </li>
             </ul>
@@ -407,7 +407,7 @@
               to="/contact"
               class="w-full inline-flex items-center justify-center px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-colors focus-ring"
             >
-              <UIcon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 mr-2" />
+              <Icon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 mr-2" />
               Schedule Call
             </NuxtLink>
           </div>
@@ -416,7 +416,7 @@
           <div class="bg-white dark:bg-gray-800 p-8 rounded-xl shadow-md border border-gray-200 dark:border-gray-700">
             <div class="text-center mb-6">
               <div class="inline-flex p-3 bg-purple-100 dark:bg-purple-900/30 rounded-xl mb-4">
-                <UIcon name="i-heroicons-document-text-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
+                <Icon name="i-heroicons-document-text-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
               </div>
               <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">Custom Quote</h3>
               <p class="text-gray-600 dark:text-gray-400">Detailed proposal for your specific project</p>
@@ -424,19 +424,19 @@
             
             <ul class="space-y-3 text-sm text-gray-600 dark:text-gray-400 mb-6">
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Comprehensive project breakdown
               </li>
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Timeline and milestone planning
               </li>
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Transparent pricing structure
               </li>
               <li class="flex items-center">
-                <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
+                <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-3" />
                 Success metrics and deliverables
               </li>
             </ul>
@@ -445,7 +445,7 @@
               to="/contact"
               class="w-full inline-flex items-center justify-center px-6 py-3 bg-purple-600 hover:bg-purple-700 text-white font-semibold rounded-lg transition-colors focus-ring"
             >
-              <UIcon name="i-heroicons-envelope-20-solid" class="w-5 h-5 mr-2" />
+              <Icon name="i-heroicons-envelope-20-solid" class="w-5 h-5 mr-2" />
               Request Quote
             </NuxtLink>
           </div>
@@ -454,15 +454,15 @@
         <!-- Trust Indicators -->
         <div class="flex flex-wrap justify-center items-center gap-8 text-sm text-gray-500 dark:text-gray-400">
           <div class="flex items-center">
-            <UIcon name="i-heroicons-shield-check-20-solid" class="w-5 h-5 text-green-500 mr-2" />
+            <Icon name="i-heroicons-shield-check-20-solid" class="w-5 h-5 text-green-500 mr-2" />
             Staff DevRel Experience
           </div>
           <div class="flex items-center">
-            <UIcon name="i-heroicons-globe-europe-africa-20-solid" class="w-5 h-5 text-blue-500 mr-2" />
+            <Icon name="i-heroicons-globe-europe-africa-20-solid" class="w-5 h-5 text-blue-500 mr-2" />
             Working Globally from Amsterdam
           </div>
           <div class="flex items-center">
-            <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 text-purple-500 mr-2" />
+            <Icon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 text-purple-500 mr-2" />
             Transparent Communication
           </div>
         </div>

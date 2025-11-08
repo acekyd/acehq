@@ -41,7 +41,7 @@
             class="p-2 text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors focus-ring rounded-lg"
             aria-label="Toggle dark mode"
           >
-            <UIcon 
+            <Icon 
               :name="colorMode.value === 'dark' ? 'i-heroicons-sun-20-solid' : 'i-heroicons-moon-20-solid'" 
               class="w-5 h-5" 
             />
@@ -61,7 +61,7 @@
             class="md:hidden p-2 text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors focus-ring rounded-lg"
             aria-label="Toggle menu"
           >
-            <UIcon 
+            <Icon 
               :name="showMobileMenu ? 'i-heroicons-x-mark-20-solid' : 'i-heroicons-bars-3-20-solid'" 
               class="w-6 h-6" 
             />

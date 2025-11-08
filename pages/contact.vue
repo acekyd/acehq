@@ -18,7 +18,7 @@
             href="mailto:hello@acehq.xyz"
             class="inline-flex items-center px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-lg transition-colors focus-ring"
           >
-            <UIcon name="i-heroicons-envelope-20-solid" class="w-4 h-4 mr-2" />
+            <Icon name="i-heroicons-envelope-20-solid" class="w-4 h-4 mr-2" />
             hello@acehq.xyz
           </a>
           
@@ -28,7 +28,7 @@
             rel="noopener noreferrer"
             class="inline-flex items-center px-6 py-3 bg-white dark:bg-gray-800 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 font-medium rounded-lg transition-colors focus-ring"
           >
-            <UIcon name="i-simple-icons-linkedin" class="w-4 h-4 mr-2" />
+            <Icon name="i-simple-icons-linkedin" class="w-4 h-4 mr-2" />
             LinkedIn
           </a>
         </div>
@@ -48,7 +48,7 @@
             <div class="bg-gradient-to-r from-blue-600 to-purple-600 text-white p-8 rounded-xl">
               <div class="flex items-center mb-4">
                 <div class="bg-white/20 p-3 rounded-lg mr-4">
-                  <UIcon name="i-heroicons-calendar-days-20-solid" class="w-6 h-6" />
+                  <Icon name="i-heroicons-calendar-days-20-solid" class="w-6 h-6" />
                 </div>
                 <h3 class="text-xl font-bold">Book a Discovery Call</h3>
               </div>
@@ -59,19 +59,19 @@
               
               <div class="space-y-3 mb-6 text-sm text-blue-100">
                 <div class="flex items-center">
-                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
+                  <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
                   Free 30-minute consultation
                 </div>
                 <div class="flex items-center">
-                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
+                  <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
                   Project scope and timeline discussion
                 </div>
                 <div class="flex items-center">
-                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
+                  <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
                   Initial strategy recommendations
                 </div>
                 <div class="flex items-center">
-                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
+                  <Icon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 mr-3 flex-shrink-0" />
                   Available across time zones
                 </div>
               </div>
@@ -83,7 +83,7 @@
                 rel="noopener noreferrer"
                 class="inline-flex items-center px-6 py-3 bg-white text-blue-600 hover:bg-gray-100 font-semibold rounded-lg transition-colors focus-ring"
               >
-                <UIcon name="i-heroicons-calendar-days-20-solid" class="w-4 h-4 mr-2" />
+                <Icon name="i-heroicons-calendar-days-20-solid" class="w-4 h-4 mr-2" />
                 Schedule Call
               </a>
             </div>
@@ -91,14 +91,14 @@
             <!-- Direct Contact -->
             <div class="bg-gray-50 dark:bg-gray-900 p-8 rounded-xl border border-gray-200 dark:border-gray-700">
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
-                <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
+                <Icon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
                 Direct Contact
               </h3>
               
               <div class="space-y-4">
                 <div class="flex items-center">
                   <div class="bg-blue-100 dark:bg-blue-900/30 p-2 rounded-lg mr-4">
-                    <UIcon name="i-heroicons-envelope-20-solid" class="w-5 h-5 text-blue-600 dark:text-blue-400" />
+                    <Icon name="i-heroicons-envelope-20-solid" class="w-5 h-5 text-blue-600 dark:text-blue-400" />
                   </div>
                   <div>
                     <p class="text-sm text-gray-500 dark:text-gray-400">Email</p>
@@ -110,7 +110,7 @@
                 
                 <div class="flex items-center">
                   <div class="bg-green-100 dark:bg-green-900/30 p-2 rounded-lg mr-4">
-                    <UIcon name="i-heroicons-map-pin-20-solid" class="w-5 h-5 text-green-600 dark:text-green-400" />
+                    <Icon name="i-heroicons-map-pin-20-solid" class="w-5 h-5 text-green-600 dark:text-green-400" />
                   </div>
                   <div>
                     <p class="text-sm text-gray-500 dark:text-gray-400">Location</p>
@@ -120,7 +120,7 @@
                 
                 <div class="flex items-center">
                   <div class="bg-purple-100 dark:bg-purple-900/30 p-2 rounded-lg mr-4">
-                    <UIcon name="i-heroicons-clock-20-solid" class="w-5 h-5 text-purple-600 dark:text-purple-400" />
+                    <Icon name="i-heroicons-clock-20-solid" class="w-5 h-5 text-purple-600 dark:text-purple-400" />
                   </div>
                   <div>
                     <p class="text-sm text-gray-500 dark:text-gray-400">Availability</p>
@@ -133,7 +133,7 @@
             <!-- Social Links -->
             <div class="bg-gray-50 dark:bg-gray-900 p-8 rounded-xl border border-gray-200 dark:border-gray-700">
               <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-6 flex items-center">
-                <UIcon name="i-heroicons-users-20-solid" class="w-5 h-5 mr-2" />
+                <Icon name="i-heroicons-users-20-solid" class="w-5 h-5 mr-2" />
                 Connect & Follow
               </h3>
               
@@ -144,7 +144,7 @@
                   rel="noopener noreferrer"
                   class="flex items-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group"
                 >
-                  <UIcon name="i-simple-icons-x" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-black dark:group-hover:text-white mr-3" />
+                  <Icon name="i-simple-icons-x" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-black dark:group-hover:text-white mr-3" />
                   <span class="text-sm text-gray-600 dark:text-gray-400 group-hover:text-black dark:group-hover:text-white">Twitter/X</span>
                 </a>
                 
@@ -154,7 +154,7 @@
                   rel="noopener noreferrer"
                   class="flex items-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group"
                 >
-                  <UIcon name="i-simple-icons-linkedin" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-blue-600 mr-3" />
+                  <Icon name="i-simple-icons-linkedin" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-blue-600 mr-3" />
                   <span class="text-sm text-gray-600 dark:text-gray-400 group-hover:text-blue-600">LinkedIn</span>
                 </a>
                 
@@ -164,7 +164,7 @@
                   rel="noopener noreferrer"
                   class="flex items-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group"
                 >
-                  <UIcon name="i-simple-icons-github" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white mr-3" />
+                  <Icon name="i-simple-icons-github" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white mr-3" />
                   <span class="text-sm text-gray-600 dark:text-gray-400 group-hover:text-gray-900 dark:group-hover:text-white">GitHub</span>
                 </a>
                 
@@ -174,7 +174,7 @@
                   rel="noopener noreferrer"
                   class="flex items-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group"
                 >
-                  <UIcon name="i-simple-icons-youtube" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-red-600 mr-3" />
+                  <Icon name="i-simple-icons-youtube" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-red-600 mr-3" />
                   <span class="text-sm text-gray-600 dark:text-gray-400 group-hover:text-red-600">YouTube</span>
                 </a>
                 
@@ -184,7 +184,7 @@
                   rel="noopener noreferrer"
                   class="flex items-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group"
                 >
-                  <UIcon name="i-simple-icons-twitch" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-purple-600 mr-3" />
+                  <Icon name="i-simple-icons-twitch" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-purple-600 mr-3" />
                   <span class="text-sm text-gray-600 dark:text-gray-400 group-hover:text-purple-600">Twitch</span>
                 </a>
                 
@@ -194,7 +194,7 @@
                   rel="noopener noreferrer"
                   class="flex items-center p-3 bg-white dark:bg-gray-800 rounded-lg border border-gray-200 dark:border-gray-700 hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors group"
                 >
-                  <UIcon name="i-simple-icons-discord" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-indigo-600 mr-3" />
+                  <Icon name="i-simple-icons-discord" class="w-5 h-5 text-gray-600 dark:text-gray-400 group-hover:text-indigo-600 mr-3" />
                   <span class="text-sm text-gray-600 dark:text-gray-400 group-hover:text-indigo-600">Discord</span>
                 </a>
               </div>
@@ -220,7 +220,7 @@
           <!-- Response Time -->
           <div class="text-center">
             <div class="bg-blue-100 dark:bg-blue-900/30 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-              <UIcon name="i-heroicons-clock-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
+              <Icon name="i-heroicons-clock-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
             </div>
             <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Quick Response</h3>
             <p class="text-gray-600 dark:text-gray-400 text-sm">
@@ -231,7 +231,7 @@
           <!-- Discovery Process -->
           <div class="text-center">
             <div class="bg-purple-100 dark:bg-purple-900/30 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-              <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
+              <Icon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
             </div>
             <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Discovery Call</h3>
             <p class="text-gray-600 dark:text-gray-400 text-sm">
@@ -242,7 +242,7 @@
           <!-- Proposal -->
           <div class="text-center">
             <div class="bg-green-100 dark:bg-green-900/30 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
-              <UIcon name="i-heroicons-document-text-20-solid" class="w-8 h-8 text-green-600 dark:text-green-400" />
+              <Icon name="i-heroicons-document-text-20-solid" class="w-8 h-8 text-green-600 dark:text-green-400" />
             </div>
             <h3 class="text-lg font-semibold text-gray-900 dark:text-white mb-2">Detailed Proposal</h3>
             <p class="text-gray-600 dark:text-gray-400 text-sm">

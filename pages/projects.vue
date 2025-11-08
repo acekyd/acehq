@@ -23,7 +23,7 @@
           <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
             <div class="flex items-center mb-4">
               <div class="bg-yellow-100 p-3 rounded-lg mr-4">
-                <UIcon name="i-heroicons-trophy-20-solid" class="w-6 h-6 text-yellow-600" />
+                <Icon name="i-heroicons-trophy-20-solid" class="w-6 h-6 text-yellow-600" />
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900">MyProClubs.com</h3>
@@ -46,7 +46,7 @@
           <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
             <div class="flex items-center mb-4">
               <div class="bg-red-100 p-3 rounded-lg mr-4">
-                <UIcon name="i-heroicons-video-camera-20-solid" class="w-6 h-6 text-red-600" />
+                <Icon name="i-heroicons-video-camera-20-solid" class="w-6 h-6 text-red-600" />
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900">AceKYDtv</h3>
@@ -69,7 +69,7 @@
           <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
             <div class="flex items-center mb-4">
               <div class="bg-green-100 p-3 rounded-lg mr-4">
-                <UIcon name="i-heroicons-users-20-solid" class="w-6 h-6 text-green-600" />
+                <Icon name="i-heroicons-users-20-solid" class="w-6 h-6 text-green-600" />
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900">MadeInNigeria.dev</h3>
@@ -92,7 +92,7 @@
           <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
             <div class="flex items-center mb-4">
               <div class="bg-blue-100 p-3 rounded-lg mr-4">
-                <UIcon name="i-heroicons-cpu-chip-20-solid" class="w-6 h-6 text-blue-600" />
+                <Icon name="i-heroicons-cpu-chip-20-solid" class="w-6 h-6 text-blue-600" />
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900">AI Agent Workflows</h3>
@@ -109,7 +109,7 @@
           <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
             <div class="flex items-center mb-4">
               <div class="bg-purple-100 p-3 rounded-lg mr-4">
-                <UIcon name="i-heroicons-puzzle-piece-20-solid" class="w-6 h-6 text-purple-600" />
+                <Icon name="i-heroicons-puzzle-piece-20-solid" class="w-6 h-6 text-purple-600" />
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900">BTG (Behind The Game)</h3>
@@ -126,7 +126,7 @@
           <div class="bg-white p-6 rounded-xl shadow-md border border-gray-200">
             <div class="flex items-center mb-4">
               <div class="bg-indigo-100 p-3 rounded-lg mr-4">
-                <UIcon name="i-simple-icons-discord" class="w-6 h-6 text-indigo-600" />
+                <Icon name="i-simple-icons-discord" class="w-6 h-6 text-indigo-600" />
               </div>
               <div>
                 <h3 class="text-lg font-semibold text-gray-900">AceHQ Community</h3>
@@ -163,7 +163,7 @@
             to="/contact"
             class="inline-flex items-center px-8 py-4 bg-white text-blue-600 hover:bg-gray-100 text-lg font-semibold rounded-xl transition-colors focus-ring"
           >
-            <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
+            <Icon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
             Discuss Your Project
           </NuxtLink>
           
@@ -172,7 +172,7 @@
             class="inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white hover:bg-white hover:text-blue-600 text-lg font-semibold rounded-xl transition-colors focus-ring"
           >
             View Services
-            <UIcon name="i-heroicons-arrow-right-20-solid" class="w-5 h-5 ml-2" />
+            <Icon name="i-heroicons-arrow-right-20-solid" class="w-5 h-5 ml-2" />
           </NuxtLink>
         </div>
       </div>

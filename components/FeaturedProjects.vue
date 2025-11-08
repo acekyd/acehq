@@ -100,7 +100,7 @@
           class="inline-flex items-center px-8 py-4 bg-gray-900 dark:bg-white text-white dark:text-gray-900 hover:bg-gray-800 dark:hover:bg-gray-100 text-lg font-semibold rounded-xl transition-colors focus-ring"
         >
           View All Projects
-          <UIcon name="i-heroicons-arrow-right-20-solid" class="w-5 h-5 ml-2" />
+          <Icon name="i-heroicons-arrow-right-20-solid" class="w-5 h-5 ml-2" />
         </NuxtLink>
       </div>
     </div>

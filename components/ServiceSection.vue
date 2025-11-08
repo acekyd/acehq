@@ -3,7 +3,7 @@
     <!-- Section Header -->
     <div class="flex items-start mb-8">
       <div :class="iconBgClass" class="flex-shrink-0 p-4 rounded-xl mr-6">
-        <UIcon :name="icon" :class="iconColorClass" class="w-8 h-8" />
+        <Icon :name="icon" :class="iconColorClass" class="w-8 h-8" />
       </div>
       <div class="flex-1">
         <h2 class="text-2xl md:text-3xl font-bold text-gray-900 dark:text-white mb-2">
@@ -47,7 +47,7 @@
             :class="primaryButtonClass"
             class="inline-flex items-center px-6 py-3 text-white font-semibold rounded-lg transition-colors focus-ring"
           >
-            <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-4 h-4 mr-2" />
+            <Icon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-4 h-4 mr-2" />
             Get Started
           </NuxtLink>
           
@@ -55,7 +55,7 @@
             to="/contact"
             class="inline-flex items-center px-6 py-3 bg-white dark:bg-gray-700 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-600 font-medium rounded-lg transition-colors focus-ring"
           >
-            <UIcon name="i-heroicons-calendar-days-20-solid" class="w-4 h-4 mr-2" />
+            <Icon name="i-heroicons-calendar-days-20-solid" class="w-4 h-4 mr-2" />
             Schedule Call
           </NuxtLink>
         </div>

@@ -18,7 +18,7 @@
       class="fixed bottom-8 right-8 z-50 p-3 bg-blue-600 hover:bg-blue-700 text-white rounded-full shadow-lg transition-all duration-300 focus-ring"
       aria-label="Back to top"
     >
-      <UIcon name="i-heroicons-arrow-up-20-solid" class="w-5 h-5" />
+      <Icon name="i-heroicons-arrow-up-20-solid" class="w-5 h-5" />
     </button>
   </div>
 </template>

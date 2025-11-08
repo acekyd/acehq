@@ -29,19 +29,19 @@
           <!-- Trust Indicators -->
           <div class="flex flex-wrap justify-center items-center gap-6 mb-12 text-sm text-gray-600">
             <div class="flex items-center gap-2">
-              <UIcon name="i-heroicons-building-office-20-solid" class="w-5 h-5 text-blue-600" />
+              <Icon name="i-heroicons-building-office-20-solid" class="w-5 h-5 text-blue-600" />
               Staff DevRel at Block
             </div>
             <div class="flex items-center gap-2">
-              <UIcon name="i-heroicons-map-pin-20-solid" class="w-5 h-5 text-purple-600" />
+              <Icon name="i-heroicons-map-pin-20-solid" class="w-5 h-5 text-purple-600" />
               Amsterdam, Working Globally
             </div>
             <div class="flex items-center gap-2">
-              <UIcon name="i-heroicons-microphone-20-solid" class="w-5 h-5 text-cyan-600" />
+              <Icon name="i-heroicons-microphone-20-solid" class="w-5 h-5 text-cyan-600" />
               Conference Speaker
             </div>
             <div class="flex items-center gap-2">
-              <UIcon name="i-heroicons-users-20-solid" class="w-5 h-5 text-orange-600" />
+              <Icon name="i-heroicons-users-20-solid" class="w-5 h-5 text-orange-600" />
               Community Builder
             </div>
           </div>
@@ -52,7 +52,7 @@
               to="/contact"
               class="inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white text-lg font-semibold rounded-xl transition-colors focus-ring btn-primary-hover shadow-lg"
             >
-              <UIcon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 mr-2" />
+              <Icon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 mr-2" />
               Book a Consultation
             </NuxtLink>
             
@@ -60,7 +60,7 @@
               to="/projects"
               class="inline-flex items-center px-8 py-4 bg-white border-2 border-blue-600 text-blue-600 text-lg font-semibold rounded-xl hover:bg-blue-50 transition-colors focus-ring"
             >
-              <UIcon name="i-heroicons-rocket-launch-20-solid" class="w-5 h-5 mr-2" />
+              <Icon name="i-heroicons-rocket-launch-20-solid" class="w-5 h-5 mr-2" />
               Explore Projects
             </NuxtLink>
           </div>
@@ -69,7 +69,7 @@
       
       <!-- Scroll Indicator -->
       <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <UIcon name="i-heroicons-chevron-down-20-solid" class="w-6 h-6 text-gray-400" />
+        <Icon name="i-heroicons-chevron-down-20-solid" class="w-6 h-6 text-gray-400" />
       </div>
     </section>
 
