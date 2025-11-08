@@ -17,7 +17,7 @@
         <div class="group card-hover bg-white dark:bg-gray-800 p-8 rounded-xl shadow-md border border-gray-200 dark:border-gray-700">
           <div class="mb-6">
             <div class="inline-flex p-3 bg-blue-100 dark:bg-blue-900/30 rounded-xl group-hover:bg-blue-200 dark:group-hover:bg-blue-800/40 transition-colors">
-              <Icon name="heroicons:cpu-chip-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
+              <UIcon name="i-heroicons-cpu-chip-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
             </div>
           </div>
           
@@ -30,15 +30,15 @@
           
           <ul class="space-y-2 mb-6 text-sm text-gray-600 dark:text-gray-400">
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               MCP Server Implementation
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               AI Agent Strategy
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Developer Velocity Optimization
             </li>
           </ul>
@@ -48,7 +48,7 @@
             class="inline-flex items-center text-blue-600 dark:text-blue-400 hover:text-blue-700 dark:hover:text-blue-300 font-medium transition-colors"
           >
             Learn More
-            <Icon name="heroicons:arrow-right-20-solid" class="w-4 h-4 ml-1" />
+            <UIcon name="i-heroicons-arrow-right-20-solid" class="w-4 h-4 ml-1" />
           </NuxtLink>
         </div>
         
@@ -56,7 +56,7 @@
         <div class="group card-hover bg-white dark:bg-gray-800 p-8 rounded-xl shadow-md border border-gray-200 dark:border-gray-700">
           <div class="mb-6">
             <div class="inline-flex p-3 bg-purple-100 dark:bg-purple-900/30 rounded-xl group-hover:bg-purple-200 dark:group-hover:bg-purple-800/40 transition-colors">
-              <Icon name="heroicons:user-group-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
+              <UIcon name="i-heroicons-user-group-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
             </div>
           </div>
           
@@ -69,15 +69,15 @@
           
           <ul class="space-y-2 mb-6 text-sm text-gray-600 dark:text-gray-400">
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               DevRel Strategy & Roadmaps
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Developer Community Building
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Conference Speaking & Training
             </li>
           </ul>
@@ -87,7 +87,7 @@
             class="inline-flex items-center text-purple-600 dark:text-purple-400 hover:text-purple-700 dark:hover:text-purple-300 font-medium transition-colors"
           >
             Learn More
-            <Icon name="heroicons:arrow-right-20-solid" class="w-4 h-4 ml-1" />
+            <UIcon name="i-heroicons-arrow-right-20-solid" class="w-4 h-4 ml-1" />
           </NuxtLink>
         </div>
         
@@ -95,7 +95,7 @@
         <div class="group card-hover bg-white dark:bg-gray-800 p-8 rounded-xl shadow-md border border-gray-200 dark:border-gray-700">
           <div class="mb-6">
             <div class="inline-flex p-3 bg-green-100 dark:bg-green-900/30 rounded-xl group-hover:bg-green-200 dark:group-hover:bg-green-800/40 transition-colors">
-              <Icon name="heroicons:users-20-solid" class="w-8 h-8 text-green-600 dark:text-green-400" />
+              <UIcon name="i-heroicons-users-20-solid" class="w-8 h-8 text-green-600 dark:text-green-400" />
             </div>
           </div>
           
@@ -108,15 +108,15 @@
           
           <ul class="space-y-2 mb-6 text-sm text-gray-600 dark:text-gray-400">
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Discord Server Management
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Engagement Strategies
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Event Planning & Execution
             </li>
           </ul>
@@ -126,7 +126,7 @@
             class="inline-flex items-center text-green-600 dark:text-green-400 hover:text-green-700 dark:hover:text-green-300 font-medium transition-colors"
           >
             Learn More
-            <Icon name="heroicons:arrow-right-20-solid" class="w-4 h-4 ml-1" />
+            <UIcon name="i-heroicons-arrow-right-20-solid" class="w-4 h-4 ml-1" />
           </NuxtLink>
         </div>
         
@@ -134,7 +134,7 @@
         <div class="group card-hover bg-white dark:bg-gray-800 p-8 rounded-xl shadow-md border border-gray-200 dark:border-gray-700">
           <div class="mb-6">
             <div class="inline-flex p-3 bg-orange-100 dark:bg-orange-900/30 rounded-xl group-hover:bg-orange-200 dark:group-hover:bg-orange-800/40 transition-colors">
-              <Icon name="heroicons:video-camera-20-solid" class="w-8 h-8 text-orange-600 dark:text-orange-400" />
+              <UIcon name="i-heroicons-video-camera-20-solid" class="w-8 h-8 text-orange-600 dark:text-orange-400" />
             </div>
           </div>
           
@@ -147,15 +147,15 @@
           
           <ul class="space-y-2 mb-6 text-sm text-gray-600 dark:text-gray-400">
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Live Streaming Production
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Technical Tutorials
             </li>
             <li class="flex items-center">
-              <Icon name="heroicons:check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
+              <UIcon name="i-heroicons-check-circle-20-solid" class="w-4 h-4 text-green-500 mr-2" />
               Workshop Development
             </li>
           </ul>
@@ -165,7 +165,7 @@
             class="inline-flex items-center text-orange-600 dark:text-orange-400 hover:text-orange-700 dark:hover:text-orange-300 font-medium transition-colors"
           >
             Learn More
-            <Icon name="heroicons:arrow-right-20-solid" class="w-4 h-4 ml-1" />
+            <UIcon name="i-heroicons-arrow-right-20-solid" class="w-4 h-4 ml-1" />
           </NuxtLink>
         </div>
       </div>
@@ -179,7 +179,7 @@
           to="/contact"
           class="inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white text-lg font-semibold rounded-xl transition-colors focus-ring btn-primary-hover"
         >
-          <Icon name="heroicons:chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
+          <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
           Let's Talk
         </NuxtLink>
       </div>

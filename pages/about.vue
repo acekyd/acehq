@@ -25,22 +25,22 @@
             <!-- Location and Social -->
             <div class="space-y-4 mb-8">
               <div class="flex items-center justify-center lg:justify-start text-gray-600 dark:text-gray-400">
-                <Icon name="heroicons:map-pin-20-solid" class="w-5 h-5 mr-2" />
+                <UIcon name="i-heroicons-map-pin-20-solid" class="w-5 h-5 mr-2" />
                 Amsterdam, Netherlands
               </div>
               
               <div class="flex justify-center lg:justify-start space-x-4">
                 <a href="https://twitter.com/acekyd" target="_blank" rel="noopener noreferrer" class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                  <Icon name="simple-icons:x" class="w-6 h-6" />
+                  <UIcon name="i-simple-icons-x" class="w-6 h-6" />
                 </a>
                 <a href="https://linkedin.com/in/adewaleabati" target="_blank" rel="noopener noreferrer" class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                  <Icon name="simple-icons:linkedin" class="w-6 h-6" />
+                  <UIcon name="i-simple-icons-linkedin" class="w-6 h-6" />
                 </a>
                 <a href="https://github.com/acekyd" target="_blank" rel="noopener noreferrer" class="text-gray-600 dark:text-gray-400 hover:text-blue-600 dark:hover:text-blue-400 transition-colors">
-                  <Icon name="simple-icons:github" class="w-6 h-6" />
+                  <UIcon name="i-simple-icons-github" class="w-6 h-6" />
                 </a>
                 <a href="https://youtube.com/@aceKYDtv" target="_blank" rel="noopener noreferrer" class="text-gray-600 dark:text-gray-400 hover:text-red-600 dark:hover:text-red-400 transition-colors">
-                  <Icon name="simple-icons:youtube" class="w-6 h-6" />
+                  <UIcon name="i-simple-icons-youtube" class="w-6 h-6" />
                 </a>
               </div>
             </div>
@@ -59,28 +59,28 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
               <div class="flex items-center justify-center lg:justify-start">
                 <div class="bg-blue-100 dark:bg-blue-900/30 p-2 rounded-lg mr-3">
-                  <Icon name="heroicons:building-office-20-solid" class="w-5 h-5 text-blue-600 dark:text-blue-400" />
+                  <UIcon name="i-heroicons-building-office-20-solid" class="w-5 h-5 text-blue-600 dark:text-blue-400" />
                 </div>
                 <span class="text-gray-700 dark:text-gray-300 font-medium">Staff DevRel at Block</span>
               </div>
               
               <div class="flex items-center justify-center lg:justify-start">
                 <div class="bg-purple-100 dark:bg-purple-900/30 p-2 rounded-lg mr-3">
-                  <Icon name="heroicons:cpu-chip-20-solid" class="w-5 h-5 text-purple-600 dark:text-purple-400" />
+                  <UIcon name="i-heroicons-cpu-chip-20-solid" class="w-5 h-5 text-purple-600 dark:text-purple-400" />
                 </div>
                 <span class="text-gray-700 dark:text-gray-300 font-medium">AI Workflow Specialist</span>
               </div>
               
               <div class="flex items-center justify-center lg:justify-start">
                 <div class="bg-green-100 dark:bg-green-900/30 p-2 rounded-lg mr-3">
-                  <Icon name="heroicons:microphone-20-solid" class="w-5 h-5 text-green-600 dark:text-green-400" />
+                  <UIcon name="i-heroicons-microphone-20-solid" class="w-5 h-5 text-green-600 dark:text-green-400" />
                 </div>
                 <span class="text-gray-700 dark:text-gray-300 font-medium">Conference Speaker</span>
               </div>
               
               <div class="flex items-center justify-center lg:justify-start">
                 <div class="bg-orange-100 dark:bg-orange-900/30 p-2 rounded-lg mr-3">
-                  <Icon name="heroicons:users-20-solid" class="w-5 h-5 text-orange-600 dark:text-orange-400" />
+                  <UIcon name="i-heroicons-users-20-solid" class="w-5 h-5 text-orange-600 dark:text-orange-400" />
                 </div>
                 <span class="text-gray-700 dark:text-gray-300 font-medium">Community Builder</span>
               </div>
@@ -91,7 +91,7 @@
                 to="/contact"
                 class="inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white text-lg font-semibold rounded-xl transition-colors focus-ring btn-primary-hover"
               >
-                <Icon name="heroicons:chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
+                <UIcon name="i-heroicons-chat-bubble-bottom-center-text-20-solid" class="w-5 h-5 mr-2" />
                 Let's Connect
               </NuxtLink>
               
@@ -100,7 +100,7 @@
                 class="inline-flex items-center px-8 py-4 bg-white dark:bg-gray-800 border-2 border-blue-600 text-blue-600 dark:text-blue-400 text-lg font-semibold rounded-xl hover:bg-blue-50 dark:hover:bg-gray-700 transition-colors focus-ring"
               >
                 View My Work
-                <Icon name="heroicons:arrow-right-20-solid" class="w-5 h-5 ml-2" />
+                <UIcon name="i-heroicons-arrow-right-20-solid" class="w-5 h-5 ml-2" />
               </NuxtLink>
             </div>
           </div>
@@ -125,19 +125,19 @@
               <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-4">Current Focus</h3>
               <ul class="space-y-3 text-gray-600 dark:text-gray-400">
                 <li class="flex items-start">
-                  <Icon name="heroicons:check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
                   AI agent implementations and MCP server optimization
                 </li>
                 <li class="flex items-start">
-                  <Icon name="heroicons:check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
                   Developer velocity and automation workflows
                 </li>
                 <li class="flex items-start">
-                  <Icon name="heroicons:check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
                   Community building and authentic engagement
                 </li>
                 <li class="flex items-start">
-                  <Icon name="heroicons:check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-check-circle-20-solid" class="w-5 h-5 text-green-500 mt-1 mr-3 flex-shrink-0" />
                   Conference speaking on AI agents and DevRel
                 </li>
               </ul>
@@ -147,19 +147,19 @@
               <h3 class="text-xl font-semibold text-gray-900 dark:text-white mb-4">Background</h3>
               <ul class="space-y-3 text-gray-600 dark:text-gray-400">
                 <li class="flex items-start">
-                  <Icon name="heroicons:academic-cap-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-academic-cap-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
                   Nigerian developer advocating for global tech inclusion
                 </li>
                 <li class="flex items-start">
-                  <Icon name="heroicons:globe-europe-africa-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-globe-europe-africa-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
                   Highly skilled migrant in the Netherlands
                 </li>
                 <li class="flex items-start">
-                  <Icon name="heroicons:building-office-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-building-office-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
                   Staff-level experience in developer relations
                 </li>
                 <li class="flex items-start">
-                  <Icon name="heroicons:users-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
+                  <UIcon name="i-heroicons-users-20-solid" class="w-5 h-5 text-blue-500 mt-1 mr-3 flex-shrink-0" />
                   Multi-platform content creator and community leader
                 </li>
               </ul>
@@ -193,7 +193,7 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 my-8">
               <div class="text-center">
                 <div class="bg-blue-100 dark:bg-blue-900/30 p-4 rounded-xl mb-4 inline-block">
-                  <Icon name="heroicons:lightbulb-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
+                  <UIcon name="i-heroicons-lightbulb-20-solid" class="w-8 h-8 text-blue-600 dark:text-blue-400" />
                 </div>
                 <h4 class="font-semibold text-gray-900 dark:text-white mb-2">Mission</h4>
                 <p class="text-sm text-gray-600 dark:text-gray-400">
@@ -203,7 +203,7 @@
               
               <div class="text-center">
                 <div class="bg-purple-100 dark:bg-purple-900/30 p-4 rounded-xl mb-4 inline-block">
-                  <Icon name="heroicons:heart-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
+                  <UIcon name="i-heroicons-heart-20-solid" class="w-8 h-8 text-purple-600 dark:text-purple-400" />
                 </div>
                 <h4 class="font-semibold text-gray-900 dark:text-white mb-2">Values</h4>
                 <p class="text-sm text-gray-600 dark:text-gray-400">
@@ -213,7 +213,7 @@
               
               <div class="text-center">
                 <div class="bg-green-100 dark:bg-green-900/30 p-4 rounded-xl mb-4 inline-block">
-                  <Icon name="heroicons:rocket-launch-20-solid" class="w-8 h-8 text-green-600 dark:text-green-400" />
+                  <UIcon name="i-heroicons-rocket-launch-20-solid" class="w-8 h-8 text-green-600 dark:text-green-400" />
                 </div>
                 <h4 class="font-semibold text-gray-900 dark:text-white mb-2">Vision</h4>
                 <p class="text-sm text-gray-600 dark:text-gray-400">
@@ -241,7 +241,7 @@
           <!-- Interests -->
           <div class="bg-gray-50 dark:bg-gray-900 p-6 rounded-xl border border-gray-200 dark:border-gray-700">
             <h3 class="font-semibold text-gray-900 dark:text-white mb-4 flex items-center">
-              <Icon name="heroicons:heart-20-solid" class="w-5 h-5 text-red-500 mr-2" />
+              <UIcon name="i-heroicons-heart-20-solid" class="w-5 h-5 text-red-500 mr-2" />
               Interests
             </h3>
             <ul class="space-y-2 text-gray-600 dark:text-gray-400">
@@ -257,7 +257,7 @@
           <!-- Tech Stack -->
           <div class="bg-gray-50 dark:bg-gray-900 p-6 rounded-xl border border-gray-200 dark:border-gray-700">
             <h3 class="font-semibold text-gray-900 dark:text-white mb-4 flex items-center">
-              <Icon name="heroicons:code-bracket-20-solid" class="w-5 h-5 text-blue-500 mr-2" />
+              <UIcon name="i-heroicons-code-bracket-20-solid" class="w-5 h-5 text-blue-500 mr-2" />
               Tech I Love
             </h3>
             <ul class="space-y-2 text-gray-600 dark:text-gray-400">
@@ -273,7 +273,7 @@
           <!-- Fun Facts -->
           <div class="bg-gray-50 dark:bg-gray-900 p-6 rounded-xl border border-gray-200 dark:border-gray-700">
             <h3 class="font-semibold text-gray-900 dark:text-white mb-4 flex items-center">
-              <Icon name="heroicons:sparkles-20-solid" class="w-5 h-5 text-yellow-500 mr-2" />
+              <UIcon name="i-heroicons-sparkles-20-solid" class="w-5 h-5 text-yellow-500 mr-2" />
               Fun Facts
             </h3>
             <ul class="space-y-2 text-gray-600 dark:text-gray-400">
@@ -336,7 +336,7 @@
             to="/contact"
             class="inline-flex items-center px-8 py-4 bg-white text-blue-600 hover:bg-gray-100 text-lg font-semibold rounded-xl transition-colors focus-ring"
           >
-            <Icon name="heroicons:microphone-20-solid" class="w-5 h-5 mr-2" />
+            <UIcon name="i-heroicons-microphone-20-solid" class="w-5 h-5 mr-2" />
             Book Speaking Engagement
           </NuxtLink>
           
@@ -346,7 +346,7 @@
             rel="noopener noreferrer"
             class="inline-flex items-center px-8 py-4 bg-transparent border-2 border-white text-white hover:bg-white hover:text-blue-600 text-lg font-semibold rounded-xl transition-colors focus-ring"
           >
-            <Icon name="simple-icons:discord" class="w-5 h-5 mr-2" />
+            <UIcon name="i-simple-icons-discord" class="w-5 h-5 mr-2" />
             Join Community
           </a>
         </div>
