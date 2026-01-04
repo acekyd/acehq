@@ -1,0 +1,47 @@
+[
+  {
+    "title": "MyProClubs",
+    "description": "Tournament platform for EA FC Pro Clubs, connecting competitive players and organizing leagues",
+    "creator": "Adewale Abati",
+    "status": "live",
+    "categories": ["web", "gaming", "community"],
+    "url": "https://myproclubs.com",
+    "date": "2024-01-15"
+  },
+  {
+    "title": "Bravo Trashe Gaming (BTG)",
+    "description": "Gaming community platform for esports and competitive gaming",
+    "creator": "Adewale Abati",
+    "status": "in-progress",
+    "categories": ["gaming", "community", "esports"],
+    "url": "https://btg.gg",
+    "date": "2025-06-01"
+  },
+  {
+    "title": "AceHQ Platform",
+    "description": "Minimalist platform for creatives to showcase and discover innovative projects",
+    "creator": "Adewale Abati",
+    "status": "live",
+    "categories": ["web", "design", "nuxt"],
+    "url": "https://acehq.xyz",
+    "date": "2026-01-04"
+  },
+  {
+    "title": "Creator Streaming Toolkit",
+    "description": "Open-source streaming setup guide and tools for content creators",
+    "creator": "Adewale Abati",
+    "status": "completed",
+    "categories": ["tools", "content-creation", "open-source"],
+    "url": "https://github.com/acekydtv/streaming-toolkit",
+    "date": "2025-03-10"
+  },
+  {
+    "title": "AI Agent Framework",
+    "description": "Lightweight framework for building autonomous AI agents with MCP",
+    "creator": "Adewale Abati",
+    "status": "in-progress",
+    "categories": ["ai", "frameworks", "open-source"],
+    "url": "https://github.com/acekydtv/ai-agent-framework",
+    "date": "2025-11-20"
+  }
+]

@@ -6,10 +6,10 @@
       
       <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-6 text-balance">
-          Let's Build Something <span class="gradient-text">Amazing Together</span>
+          Start Your <span class="gradient-text">AI Transformation</span>
         </h1>
         <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 text-balance">
-          Ready to transform your developer experience with AI workflows, DevRel strategy, or community building?
+          Partner with AceHQ to accelerate your engineering team's productivity through AI workflows, developer relations excellence, and strategic community building.
         </p>
         
         <!-- Quick Contact Options -->

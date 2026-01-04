@@ -6,11 +6,11 @@
       
       <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-900 dark:text-white mb-6 text-balance">
-          Professional Services for
-          <span class="gradient-text">Modern Engineering Teams</span>
+          Solutions That Drive
+          <span class="gradient-text">Engineering Excellence</span>
         </h1>
         <p class="text-xl md:text-2xl text-gray-600 dark:text-gray-300 mb-8 text-balance">
-          AI workflow consulting, developer relations strategy, and community building from a Staff Developer Advocate at Block
+          AceHQ delivers AI workflow implementations, developer relations strategies, and community building services that accelerate your team's velocity and impact.
         </p>
         
         <div class="flex flex-col sm:flex-row justify-center gap-4">

@@ -1,97 +1,131 @@
 <template>
-  <div>
-    <!-- Hero Section -->
-    <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-blue-50 via-white to-purple-50">
-      <!-- Background Pattern -->
-      <div class="absolute inset-0 grid-pattern opacity-30"></div>
-      
-      <!-- Floating Elements -->
-      <div class="absolute inset-0 overflow-hidden pointer-events-none">
-        <div class="absolute top-1/4 left-1/4 w-32 h-32 bg-blue-400/20 rounded-full blur-xl float-animation"></div>
-        <div class="absolute top-3/4 right-1/4 w-48 h-48 bg-purple-400/20 rounded-full blur-xl float-animation" style="animation-delay: 1s;"></div>
-        <div class="absolute bottom-1/4 left-1/3 w-24 h-24 bg-cyan-400/20 rounded-full blur-xl float-animation" style="animation-delay: 2s;"></div>
-      </div>
-      
-      <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="fade-in-up">
-          <!-- Headline -->
-          <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold text-gray-900 mb-6 text-balance">
-            Empowering Engineering Teams with 
-            <span class="gradient-text">AI Workflows</span>
-          </h1>
-          
-          <!-- Subheadline -->
-          <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-4xl mx-auto text-balance">
-            AceHQ brings cutting-edge AI agent implementations, developer advocacy, and community building to your organization. 
-            Real-world expertise from a Staff Developer Advocate at Block.
-          </p>
-          
-          <!-- Trust Indicators -->
-          <div class="flex flex-wrap justify-center items-center gap-6 mb-12 text-sm text-gray-600">
-            <div class="flex items-center gap-2">
-              <Icon name="i-heroicons-building-office-20-solid" class="w-5 h-5 text-blue-600" />
-              Staff DevRel at Block
-            </div>
-            <div class="flex items-center gap-2">
-              <Icon name="i-heroicons-map-pin-20-solid" class="w-5 h-5 text-purple-600" />
-              Amsterdam, Working Globally
-            </div>
-            <div class="flex items-center gap-2">
-              <Icon name="i-heroicons-microphone-20-solid" class="w-5 h-5 text-cyan-600" />
-              Conference Speaker
-            </div>
-            <div class="flex items-center gap-2">
-              <Icon name="i-heroicons-users-20-solid" class="w-5 h-5 text-orange-600" />
-              Community Builder
-            </div>
-          </div>
-          
-          <!-- CTA Buttons -->
-          <div class="flex flex-col sm:flex-row justify-center gap-4 mb-16">
-            <NuxtLink
-              to="/contact"
-              class="inline-flex items-center px-8 py-4 bg-blue-600 hover:bg-blue-700 text-white text-lg font-semibold rounded-xl transition-colors focus-ring btn-primary-hover shadow-lg"
-            >
-              <Icon name="i-heroicons-calendar-days-20-solid" class="w-5 h-5 mr-2" />
-              Book a Consultation
-            </NuxtLink>
-            
-            <NuxtLink
-              to="/projects"
-              class="inline-flex items-center px-8 py-4 bg-white border-2 border-blue-600 text-blue-600 text-lg font-semibold rounded-xl hover:bg-blue-50 transition-colors focus-ring"
-            >
-              <Icon name="i-heroicons-rocket-launch-20-solid" class="w-5 h-5 mr-2" />
-              Explore Projects
-            </NuxtLink>
-          </div>
+  <div class="py-16 lg:py-24">
+    <!-- Hero -->
+    <section class="fade-in-up">
+      <div class="flex items-center gap-3">
+        <div class="w-7 h-7 rounded-full bg-blue-400 flex items-center justify-center">
+          <div class="w-2.5 h-2.5 rounded-full bg-white"></div>
         </div>
+        <p class="text-sm muted">A minimalist space for builders.</p>
       </div>
-      
-      <!-- Scroll Indicator -->
-      <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
-        <Icon name="i-heroicons-chevron-down-20-solid" class="w-6 h-6 text-gray-400" />
+
+      <h1 class="mt-10 text-4xl sm:text-5xl font-semibold tracking-tight">
+        AceHQ is a home for young creatives building interesting projects.
+      </h1>
+
+      <p class="mt-6 text-base sm:text-lg muted max-w-2xl">
+        We collect project links, share short updates, and keep the site intentionally simple.
+        No fluff. Just things worth checking out.
+      </p>
+    </section>
+
+    <div class="my-14 hr"></div>
+
+    <!-- Projects -->
+    <section id="projects" class="scroll-mt-16">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="mt-6 space-y-6">
+        <article
+          v-for="p in projects"
+          :key="p.title"
+          class="group"
+        >
+          <a
+            :href="p.url"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="link text-[15px] font-medium"
+          >
+            {{ p.title }}
+          </a>
+
+          <p class="mt-1 text-sm muted">
+            {{ p.description }}
+          </p>
+
+          <p class="mt-2 text-xs text-gray-500 dark:text-gray-400">
+            {{ p.creator }} · {{ p.status }} · {{ p.categories.join(' · ') }}
+          </p>
+        </article>
       </div>
     </section>
 
-    <!-- Simple About Section -->
-    <section class="py-20 bg-white">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
-          Where Technology Meets Community
-        </h2>
-        <p class="text-xl text-gray-600 mb-8">
-          AceHQ is the umbrella brand for Adewale Abati's consulting, content creation, and digital ventures. 
-          From AI workflow implementations at Block to building gaming communities.
-        </p>
+    <div class="my-14 hr"></div>
+
+    <!-- About -->
+    <section id="about" class="scroll-mt-16">
+      <h2 class="section-title">About</h2>
+
+      <div class="mt-6 prose prose-gray dark:prose-invert max-w-none">
+        <ContentDoc path="/pages/about" />
       </div>
+    </section>
+
+    <div class="my-14 hr"></div>
+
+    <!-- Blog -->
+    <section id="blog" class="scroll-mt-16">
+      <div class="flex items-baseline justify-between gap-6 flex-wrap">
+        <h2 class="section-title">Blog</h2>
+        <NuxtLink to="/blog" class="text-sm link">View all</NuxtLink>
+      </div>
+
+      <div v-if="posts?.length" class="mt-6 space-y-6">
+        <article v-for="post in posts" :key="post._path">
+          <NuxtLink :to="post._path" class="link text-[15px] font-medium">
+            {{ post.title }}
+          </NuxtLink>
+          <p class="mt-1 text-xs text-gray-500 dark:text-gray-400">
+            {{ post.author }} · {{ formatDate(post.date) }}
+          </p>
+          <p class="mt-2 text-sm muted">
+            {{ post.description }}
+          </p>
+        </article>
+      </div>
+
+      <p v-else class="mt-6 text-sm muted">No posts yet.</p>
+    </section>
+
+    <div class="my-14 hr"></div>
+
+    <!-- Contact -->
+    <section id="contact" class="scroll-mt-16">
+      <h2 class="section-title">Contact</h2>
+      <p class="mt-6 text-sm muted">
+        Want to share a project or say hi? Email
+        <a class="link" href="mailto:hello@acehq.xyz">hello@acehq.xyz</a>
+        or join the Discord:
+        <a class="link" href="https://discord.gg/acehq" target="_blank" rel="noopener noreferrer">discord.gg/acehq</a>.
+      </p>
     </section>
   </div>
 </template>
 
-<script setup>
-// SEO and meta configuration
+<script setup lang="ts">
+import projectsData from '~/data/projects.json'
+import type { Project } from '~/components/ProjectCardMinimal.vue'
+
+const projects = computed<Project[]>(() => {
+  const list = [...(projectsData as Project[])]
+  return list.sort((a, b) => (a.date < b.date ? 1 : -1))
+})
+
+const { data: posts } = await useAsyncData('home-blog', () =>
+  queryContent('blog').sort({ date: -1 }).limit(3).find()
+)
+
+const formatDate = (value: string) => {
+  try {
+    return new Intl.DateTimeFormat('en-GB', { year: 'numeric', month: 'short', day: '2-digit' }).format(new Date(value))
+  } catch {
+    return value
+  }
+}
+
 useSeoMeta({
-  title: 'AceHQ - AI Workflows & Developer Relations Expertise',
-  description: 'Empowering engineering teams through AI workflows, developer relations, and community building. Staff Developer Advocate expertise from Block, based in Amsterdam.',
+  title: 'AceHQ',
+  description: 'AceHQ is a minimalist platform for young creatives building interesting projects.'
 })
 </script>

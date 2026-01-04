@@ -15,8 +15,8 @@
           </div>
           
           <p class="text-gray-600 dark:text-gray-400 mb-6 max-w-md">
-            Empowering engineering teams through AI workflows, developer relations expertise, and community building. 
-            Staff Developer Advocate experience from Block, based in Amsterdam, working globally.
+            Professional AI workflow consulting, developer relations strategy, and community building services. 
+            We partner with organizations to accelerate engineering velocity and drive developer satisfaction.
           </p>
           
           <!-- Social Links -->
@@ -170,8 +170,9 @@ const socialLinks = [
 // Quick navigation links
 const quickLinks = [
   { name: 'Home', href: '/' },
+  { name: 'Services', href: '/services' },
+  { name: 'Case Studies', href: '/projects' },
   { name: 'About', href: '/about' },
-  { name: 'Projects', href: '/projects' },
   { name: 'Contact', href: '/contact' }
 ]
 
