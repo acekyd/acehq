@@ -1,7 +1,7 @@
 <template>
   <div class="py-10 lg:py-16">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-      <!-- Left column: bio + inline nav -->
+      <!-- Left column: bio + inline nav + contact -->
       <aside class="lg:col-span-4">
         <div class="sticky top-10">
           <div class="flex items-center gap-3">
@@ -27,11 +27,19 @@
           <nav class="mt-8">
             <div class="flex flex-wrap gap-x-4 gap-y-2 text-sm">
               <a class="link" href="#projects">Projects</a>
-              <a class="link" href="#about">About</a>
               <a class="link" href="#blog">Blog</a>
-              <a class="link" href="#contact">Contact</a>
             </div>
           </nav>
+
+          <!-- Contact instructions (left column) -->
+          <div class="mt-10 text-sm muted leading-relaxed">
+            <p>
+              Want to share a project or say hi? Email
+              <a class="link" href="mailto:hello@acehq.xyz">hello@acehq.xyz</a>
+              or join the Discord:
+              <a class="link" href="https://discord.gg/acehq" target="_blank" rel="noopener noreferrer">discord.gg/acehq</a>.
+            </p>
+          </div>
         </div>
       </aside>
 
@@ -65,17 +73,6 @@
 
         <div class="my-14 hr"></div>
 
-        <!-- About -->
-        <section id="about" class="scroll-mt-16">
-          <h2 class="section-title">About</h2>
-
-          <div class="mt-6 prose prose-gray dark:prose-invert max-w-none">
-            <ContentDoc path="/pages/about" />
-          </div>
-        </section>
-
-        <div class="my-14 hr"></div>
-
         <!-- Blog -->
         <section id="blog" class="scroll-mt-16">
           <div class="flex items-baseline justify-between gap-6 flex-wrap">
@@ -98,19 +95,6 @@
           </div>
 
           <p v-else class="mt-6 text-sm muted">No posts yet.</p>
-        </section>
-
-        <div class="my-14 hr"></div>
-
-        <!-- Contact -->
-        <section id="contact" class="scroll-mt-16">
-          <h2 class="section-title">Contact</h2>
-          <p class="mt-6 text-sm muted">
-            Want to share a project or say hi? Email
-            <a class="link" href="mailto:hello@acehq.xyz">hello@acehq.xyz</a>
-            or join the Discord:
-            <a class="link" href="https://discord.gg/acehq" target="_blank" rel="noopener noreferrer">discord.gg/acehq</a>.
-          </p>
         </section>
       </div>
     </div>
@@ -145,7 +129,6 @@ useSeoMeta({
 </script>
 
 <style scoped>
-/* prevent anchor jumps from hiding under sticky left column on some browsers */
 .scroll-mt-16 {
   scroll-margin-top: 4rem;
 }
