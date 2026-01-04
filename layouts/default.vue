@@ -1,15 +1,13 @@
 <template>
   <div class="min-h-screen">
-    <Header />
+    <main class="max-w-6xl mx-auto px-6">
+      <slot />
+    </main>
 
-    <div class="lg:pl-56">
-      <main class="container-col">
-        <slot />
-      </main>
-
-      <div class="lg:pl-0">
-        <Footer />
-      </div>
-    </div>
+    <Footer />
   </div>
 </template>
+
+<script setup lang="ts">
+// No global header/nav: homepage contains its own anchored nav.
+</script>
