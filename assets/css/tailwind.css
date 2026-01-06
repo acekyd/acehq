@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Minimal, typography-first styling inspired by the reference.
+  Keep utilities available, but provide a warm, calm default.
+*/
+
+@layer base {
+  :root {
+    --paper: #fbf7f2;
+    --ink: #121212;
+    --muted: #5b5b5b;
+    --accent: #60a5fa; /* light blue */
+  }
+
+  html {
+    @apply antialiased;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-feature-settings: "ss01" 1, "ss02" 1;
+  }
+
+  /* System dark mode only (no manual toggle)
+     We apply a class via a small plugin; these styles support it.
+  */
+  html.dark body {
+    background: #0b0b0b;
+    color: #f5f5f5;
+  }
+
+  a {
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+
+  ::selection {
+    background: rgba(96, 165, 250, 0.25);
+  }
+}
+
+@layer components {
+  .container-col {
+    @apply max-w-2xl lg:max-w-3xl mx-auto px-6;
+  }
+
+  .muted {
+    @apply text-gray-600 dark:text-gray-400;
+  }
+
+  .link {
+    @apply underline decoration-gray-300 dark:decoration-gray-600 hover:decoration-blue-300 dark:hover:decoration-blue-400 transition;
+  }
+
+  .navlink {
+    @apply text-sm text-gray-700 dark:text-gray-300 hover:opacity-70 transition-opacity;
+  }
+
+  .navlink-active {
+    @apply text-blue-400;
+  }
+
+  .section-title {
+    @apply text-sm font-semibold tracking-tight text-gray-900 dark:text-gray-100;
+  }
+
+  .hr {
+    @apply border-t border-gray-200/70 dark:border-gray-800/70;
+  }
+}
+
+/* Keep a couple of existing utilities used elsewhere */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}

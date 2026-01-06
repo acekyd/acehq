@@ -1,0 +1,29 @@
+[
+  {
+    "title": "MyProClubs",
+    "description": "Tournament platform for EA FC Pro Clubs, connecting competitive players and organizing leagues",
+    "creator": "Ace, Daniel, David",
+    "status": "live",
+    "categories": ["web", "gaming", "community"],
+    "url": "https://myproclubs.com",
+    "date": "2024-01-15"
+  },
+  {
+    "title": "Bravo Trashe Gaming (BTG)",
+    "description": "Gaming community platform for esports and competitive gaming",
+    "creator": "Ace, Muyiwa, Alan, Wavy",
+    "status": "in-progress",
+    "categories": ["gaming", "community", "esports"],
+    "url": "https://x.com/btgonline",
+    "date": "2025-06-01"
+  },
+  {
+    "title": "NerdHaven",
+    "description": "A minimalist merch shop for people who grew up immersed in worlds that shaped how they think, endure, and move through life.",
+    "creator": "Ace",
+    "status": "in-progress",
+    "categories": ["web", "ecommerce"],
+    "url": "https://acehq.xyz",
+    "date": "2026-01-04"
+  }
+]
