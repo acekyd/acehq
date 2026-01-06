@@ -8,7 +8,7 @@
             <div class="w-7 h-7 rounded-full bg-blue-400 flex items-center justify-center">
               <div class="w-2.5 h-2.5 rounded-full bg-white"></div>
             </div>
-            <p class="text-sm muted">A minimalist space for builders.</p>
+            <p class="text-sm muted">A creative space for builders.</p>
           </div>
 
           <h1 class="mt-8 text-3xl sm:text-4xl font-semibold tracking-tight">
@@ -23,23 +23,21 @@
             We collect project links, share short updates, and keep the site intentionally simple.
           </p>
 
-          <!-- Inline nav (all links on one line) -->
-          <nav class="mt-8">
-            <div class="flex flex-wrap gap-x-4 gap-y-2 text-sm">
-              <a class="link" href="#projects">Projects</a>
-              <a class="link" href="#blog">Blog</a>
-            </div>
-          </nav>
-
           <!-- Contact instructions (left column) -->
           <div class="mt-10 text-sm muted leading-relaxed">
             <p>
               Want to share a project or say hi? Email
               <a class="link" href="mailto:hello@acehq.xyz">hello@acehq.xyz</a>
-              or join the Discord:
-              <a class="link" href="https://discord.gg/acehq" target="_blank" rel="noopener noreferrer">discord.gg/acehq</a>.
             </p>
           </div>
+
+           <!-- Inline nav (all links on one line) -->
+            <!-- <nav class="mt-8">
+              <div class="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+                <a class="link" href="#projects">Projects</a>
+                <a class="link" href="# blog">Blog</a>
+              </div>
+            </nav> -->
         </div>
       </aside>
 
